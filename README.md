@@ -3,7 +3,7 @@
 This folder contains the Privacy Policy and Terms of Service pages for the Portfolio Discord bot operated by NQs.
 
 ## Before publishing
-1. Open `privacy.html` and replace `[ADD A CONTACT EMAIL OR REMOVE THIS LINE]` with a public contact email, or remove that list item.
+1. Open `privacy.html` and replace with a public contact email, or remove that list item.
 2. Confirm the descriptions match what the bot actually does and what data it actually processes.
 3. Review the documents for your circumstances and applicable laws.
 
